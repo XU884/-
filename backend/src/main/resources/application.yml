@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: grade-management
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/grade_db?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false}
+    username: ${SPRING_DATASOURCE_USERNAME:root}
+    password: ${SPRING_DATASOURCE_PASSWORD:123456}
+  jpa:
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
+  sql:
+    init:
+      mode: never
+  jackson:
+    time-zone: GMT+8
+
+jwt:
+  secret: VniKvg2bcGjJLnIAhyD7LbZK/i4zqVUzwgokoxEAL0UGN41z3JDBMdqBRztPQyye
+  expire-hours: 24
+
+logging:
+  level:
+    root: info

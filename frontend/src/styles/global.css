@@ -1,0 +1,71 @@
+/* 全局样式：响应式辅助 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #f5f7fa;
+}
+
+.page-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.06);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.toolbar .spacer {
+  flex: 1;
+}
+
+.stat-card {
+  color: #fff;
+  border-radius: 8px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stat-card .icon {
+  font-size: 40px;
+  opacity: 0.9;
+}
+
+.stat-card .value {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat-card .label {
+  font-size: 13px;
+  opacity: 0.92;
+}
+
+.gpa-fail {
+  color: #f56c6c;
+  font-weight: 600;
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .page-card {
+    padding: 12px;
+  }
+  .hide-on-mobile {
+    display: none !important;
+  }
+  .toolbar {
+    gap: 8px;
+  }
+}

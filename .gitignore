@@ -1,0 +1,18 @@
+backend/target/
+backend/data/
+frontend/node_modules/
+frontend/dist/
+tools/node_modules/
+tools/package-lock.json
+tools/build-backend.log
+tools/npm-install.log
+.idea/
+*.log
+
+# 报告与交付物
+*.docx
+*.pdf
+screenshots/
+report_assets/
+大学成绩管理系统-提交材料/
+*.url
