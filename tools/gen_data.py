@@ -241,7 +241,7 @@ lines.append("")
 
 # 用户：admin(id=1) + 教师(2..20) + 学生(21..)
 user_rows = []
-user_rows.append((1, "admin", HASH_ADMIN, "系统管理员", "ADMIN", None, None, None,
+user_rows.append((1, "admin", HASH_ADMIN, "李明", "ADMIN", None, None, None,
                   "2023-09-01 08:00:00"))
 college_of_major = {m[0]: m[2] for m in MAJORS}
 college_of_class = {}
